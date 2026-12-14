@@ -4,6 +4,8 @@ from tensorflow.keras.preprocessing.image import img_to_array, load_img
 import numpy as np
 from PIL import Image
 
+import utils.transport
+import utils.session
 # Constants
 IMAGE_SIZE = 256  # Image input size for the model (adjust if needed)
 
